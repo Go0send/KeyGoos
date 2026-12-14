@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="./keygoos.svg" width="108" height="108" alt="KeyGoos">
-
-# KeyGoos
-
-Переключай рабочие столы Windows 11 по номеру и бери активное окно с собой.
+<img src="./keygoos-banner.svg" width="880" alt="KeyGoos — виртуальные рабочие столы Windows 11">
 
 **[Русский](#русский)** &nbsp; · &nbsp; **[English](#english)**
 
@@ -15,6 +11,8 @@
 </div>
 
 ## Русский
+
+> **Смена стола** · **Перенос окна** · **Запуск из трея**
 
 KeyGoos — небольшая утилита на **Rust**, созданная с одной целью — упростить переключение между виртуальными рабочими столами **Windows 11**.
 
@@ -35,6 +33,8 @@ KeyGoos — небольшая утилита на **Rust**, созданная 
 <sub>Память указана в среднем за 30 секунд работы в трее без переключения столов.</sub>
 
 ## English
+
+> **Desktop switching** · **Move the active window** · **System tray**
 
 KeyGoos is a lightweight utility written in **Rust** to make switching between virtual desktops in **Windows 11** easier.
 
