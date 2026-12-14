@@ -36,6 +36,11 @@
 
 </details>
 
+<img src="./tray-ru.svg" width="960" alt="Меню в трее и расход ресурсов KeyGoos 1.0.1">
+
+<details>
+<summary><b>Меню и замеры в текстовом виде</b></summary>
+
 ### Меню в трее
 
 Нажми правой кнопкой мыши на значок KeyGoos рядом с часами.
@@ -55,6 +60,8 @@
 | Размер файла | **299 КиБ** | Только KeyGoos.exe |
 
 <sub>Замеры для версии 1.0.1. В других версиях значения могут отличаться.</sub>
+
+</details>
 
 ### Частые вопросы
 
@@ -103,6 +110,11 @@ KeyGoos автоматически закрывает пустые столы п
 
 </details>
 
+<img src="./tray-en.svg" width="960" alt="Tray controls and resource usage for KeyGoos 1.0.1">
+
+<details>
+<summary><b>Tray controls and measurements in plain text</b></summary>
+
 ### System tray
 
 Right-click the KeyGoos icon near the clock.
@@ -122,6 +134,8 @@ Right-click the KeyGoos icon near the clock.
 | File size | **299 KiB** | KeyGoos.exe only |
 
 <sub>Measured on version 1.0.1. Other versions may differ.</sub>
+
+</details>
 
 ### Frequently asked questions
 
