@@ -1,6 +1,18 @@
-# KeyGoos · 1.0.1
+<div align="center">
 
-[Русский](#русский) · [English](#english)
+<img src="./keygoos.svg" width="108" height="108" alt="KeyGoos">
+
+# KeyGoos
+
+Переключай рабочие столы Windows 11 по номеру и бери активное окно с собой.
+
+**[Русский](#русский)** &nbsp; · &nbsp; **[English](#english)**
+
+[![Релиз](https://img.shields.io/github/v/release/Go0send/KeyGoos?label=релиз&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases/latest) [![Скачивания](https://img.shields.io/github/downloads/Go0send/KeyGoos/total?label=скачивания&color=8db6ff&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases) [![Звёзды](https://img.shields.io/github/stars/Go0send/KeyGoos?style=flat&label=звёзды&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/stargazers)
+
+[![Скачать KeyGoos.exe для Windows 11 x64](https://img.shields.io/badge/Windows_11_x64-↓_Скачать_.exe-75f1de?style=for-the-badge&labelColor=14213d)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+
+</div>
 
 ## Русский
 
@@ -8,19 +20,20 @@ KeyGoos — небольшая утилита на **Rust**, созданная 
 
 | Горячие клавиши | Действие |
 | --- | --- |
-| **Alt + 1–9** | Перейти на рабочий стол по номеру |
-| **Alt + Shift + 1–9** | Перенести активное окно и перейти вместе с ним |
+| <kbd>Alt</kbd> + <kbd>1–9</kbd> | Перейти на рабочий стол по номеру |
+| <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Перенести активное окно и перейти вместе с ним |
 
 Например, нажми **Alt + 2**, чтобы перейти на второй стол, или **Alt + Shift + 2**, чтобы взять текущее окно с собой.
-
 
 ## English
 
 KeyGoos is a lightweight utility written in **Rust** to make switching between virtual desktops in **Windows 11** easier.
 
+[Download KeyGoos.exe for Windows 11 x64](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+
 | Keyboard shortcut | Action |
 | --- | --- |
-| **Alt + 1–9** | Switch to a desktop by number |
-| **Alt + Shift + 1–9** | Move the active window to the selected desktop and switch to it |
+| <kbd>Alt</kbd> + <kbd>1–9</kbd> | Switch to a desktop by number |
+| <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Move the active window to the selected desktop and switch to it |
 
 For example, press **Alt + 2** to switch to desktop 2, or **Alt + Shift + 2** to take the active window with you.
