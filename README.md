@@ -4,9 +4,9 @@
 
 [![Скачать KeyGoos.exe для Windows 11 x64](https://img.shields.io/badge/Windows_11_x64-↓_Скачать_.exe-75f1de?style=for-the-badge&labelColor=14213d)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
 
-**[Русский](#русский)**　·　**[English](#english)**　·　[Все версии](https://github.com/Go0send/KeyGoos/releases)　·　[Сообщить об ошибке](https://github.com/Go0send/KeyGoos/issues)
+[![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-28486a?style=for-the-badge)](#русский) [![English](https://img.shields.io/badge/English-28486a?style=for-the-badge)](#english) [![Релизы](https://img.shields.io/badge/%D0%A0%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-192e48?style=for-the-badge)](https://github.com/Go0send/KeyGoos/releases) [![Сообщить об ошибке](https://img.shields.io/badge/%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B8%D1%82%D1%8C%20%D0%BE%D0%B1%20%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B5-192e48?style=for-the-badge)](https://github.com/Go0send/KeyGoos/issues)
 
-[![Релиз](https://img.shields.io/github/v/release/Go0send/KeyGoos?label=релиз&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases/latest) [![Скачивания](https://img.shields.io/github/downloads/Go0send/KeyGoos/total?label=скачивания&color=8db6ff&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases) [![Звёзды](https://img.shields.io/github/stars/Go0send/KeyGoos?style=flat&label=звёзды&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/stargazers)
+[![Релиз](https://img.shields.io/github/v/release/Go0send/KeyGoos?style=for-the-badge&label=релиз&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases/latest) [![Скачивания](https://img.shields.io/github/downloads/Go0send/KeyGoos/total?style=for-the-badge&label=скачивания&color=8db6ff&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases) [![Звёзды](https://img.shields.io/github/stars/Go0send/KeyGoos?style=for-the-badge&label=звёзды&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/stargazers)
 
 <img src="./overview.svg" width="960" alt="Alt и цифра переключают стол, Shift переносит окно, меню в трее помогает найти приложение">
 
@@ -15,6 +15,11 @@
 ## Русский
 
 **KeyGoos** — утилита на **Rust** для виртуальных рабочих столов **Windows 11 x64**. Можно держать браузер на первом столе, редактор на втором, а чаты на третьем и переходить к ним без открытия Win + Tab.
+
+[![Первый запуск — Скачать KeyGoos.exe](./guide-ru.svg)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+
+<details>
+<summary><b>Первый запуск и горячие клавиши текстом</b></summary>
 
 ### Первый запуск
 
@@ -26,8 +31,10 @@
 
 | Задача | Сочетание | Что произойдёт |
 | :--- | :--- | :--- |
-| **Сменить стол** | <kbd>Alt</kbd> + <kbd>1–9</kbd> | Перейдёшь на выбранный стол. Окна останутся на своих местах. |
-| **Забрать окно** | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Активное окно перейдёт на выбранный стол вместе с тобой. |
+| **Сменить стол** | <kbd>Alt + 1–9</kbd> | Перейдёшь на выбранный стол. Окна останутся на своих местах. |
+| **Забрать окно** | <kbd>Alt + Shift + 1–9</kbd> | Активное окно перейдёт на выбранный стол вместе с тобой. |
+
+</details>
 
 ### Меню в трее
 
@@ -76,6 +83,11 @@ KeyGoos автоматически закрывает пустые столы п
 
 **KeyGoos** is a **Rust** utility for switching between virtual desktops on **Windows 11 x64**. Keep your browser on desktop 1, your editor on 2 and chats on 3, then jump straight to any of them without opening Task View.
 
+[![Quick start — Download KeyGoos.exe](./guide-en.svg)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+
+<details>
+<summary><b>Quick start and shortcuts in plain text</b></summary>
+
 ### Quick start
 
 1. [Download KeyGoos.exe](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe), save it in a permanent folder and run it.
@@ -86,8 +98,10 @@ KeyGoos автоматически закрывает пустые столы п
 
 | Task | Shortcut | Result |
 | :--- | :--- | :--- |
-| **Switch desktops** | <kbd>Alt</kbd> + <kbd>1–9</kbd> | Jump to the selected desktop. Windows stay where they are. |
-| **Take a window along** | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Move the active window and switch to its new desktop. |
+| **Switch desktops** | <kbd>Alt + 1–9</kbd> | Jump to the selected desktop. Windows stay where they are. |
+| **Take a window along** | <kbd>Alt + Shift + 1–9</kbd> | Move the active window and switch to its new desktop. |
+
+</details>
 
 ### System tray
 
