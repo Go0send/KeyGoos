@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./keygoos-banner.svg" width="880" alt="KeyGoos — виртуальные рабочие столы Windows 11">
+<img src="./keygoos-banner.svg?v=2" width="920" alt="KeyGoos — виртуальные рабочие столы Windows 11">
 
 **[Русский](#русский)** &nbsp; · &nbsp; **[English](#english)**
 
