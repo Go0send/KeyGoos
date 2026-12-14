@@ -2,38 +2,59 @@
 
 <img src="./desktop-flow.svg" width="960" alt="KeyGoos — виртуальные рабочие столы Windows 11">
 
-**[Русский](#русский)** &nbsp; · &nbsp; **[English](#english)**
+[![Скачать KeyGoos.exe для Windows 11 x64](https://img.shields.io/badge/Windows_11_x64-↓_Скачать_.exe-75f1de?style=for-the-badge&labelColor=14213d)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+
+**[Русский](#русский)**　·　**[English](#english)**　·　[Все версии](https://github.com/Go0send/KeyGoos/releases)　·　[Сообщить об ошибке](https://github.com/Go0send/KeyGoos/issues)
 
 [![Релиз](https://img.shields.io/github/v/release/Go0send/KeyGoos?label=релиз&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases/latest) [![Скачивания](https://img.shields.io/github/downloads/Go0send/KeyGoos/total?label=скачивания&color=8db6ff&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases) [![Звёзды](https://img.shields.io/github/stars/Go0send/KeyGoos?style=flat&label=звёзды&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/stargazers)
 
-[![Скачать KeyGoos.exe для Windows 11 x64](https://img.shields.io/badge/Windows_11_x64-↓_Скачать_.exe-75f1de?style=for-the-badge&labelColor=14213d)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+<img src="./overview.svg" width="960" alt="Alt и цифра переключают стол, Shift переносит окно, меню в трее помогает найти приложение">
 
 </div>
 
 ## Русский
 
-KeyGoos — небольшая утилита на **Rust**, созданная с одной целью — упростить переключение между виртуальными рабочими столами **Windows 11**.
+**KeyGoos** — утилита на **Rust** для виртуальных рабочих столов **Windows 11 x64**. Можно держать браузер на первом столе, редактор на втором, а чаты на третьем и переходить к ним без открытия Win + Tab.
 
-| Горячие клавиши | Действие |
-| --- | --- |
-| <kbd>Alt</kbd> + <kbd>1–9</kbd> | Перейти на рабочий стол по номеру |
-| <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Перенести активное окно и перейти вместе с ним |
+### Первый запуск
+
+1. [Скачай KeyGoos.exe](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe), сохрани в постоянной папке и запусти.
+2. Открой любое окно и нажми **Alt + Shift + 2**. KeyGoos создаст второй стол, если его ещё нет, и перенесёт туда окно.
+3. Нажми **Alt + 1**, чтобы вернуться. Окно останется на втором столе.
+
+### Горячие клавиши
+
+| Задача | Сочетание | Что произойдёт |
+| :--- | :--- | :--- |
+| **Сменить стол** | <kbd>Alt</kbd> + <kbd>1–9</kbd> | Перейдёшь на выбранный стол. Окна останутся на своих местах. |
+| **Забрать окно** | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Активное окно перейдёт на выбранный стол вместе с тобой. |
+
+### Меню в трее
+
+Нажми правой кнопкой мыши на значок KeyGoos рядом с часами.
+
+| Пункт меню | Действие |
+| :--- | :--- |
+| **Открытые окна** | Выбери стол, затем окно, чтобы перейти прямо к нему. |
+| **Запускать с Windows** | Поставь галочку для запуска при входе в систему. Сними её, чтобы отключить автозапуск. |
+| **Выход** | Заверши работу KeyGoos и освободи горячие клавиши. |
+| **Удалить KeyGoos…** | Открой диалог удаления программы. |
 
 ### Расход ресурсов
 
-| Ресурс | KeyGoos 1.0.1 |
-| :--- | ---: |
-| Оперативная память в трее | **19,35 МиБ** |
-| Размер KeyGoos.exe | **299 КиБ** |
+| Показатель | Значение | Условия замера |
+| :--- | ---: | :--- |
+| Память | **19,35 МиБ** | Среднее за 30 секунд в трее без переключений |
+| Размер файла | **299 КиБ** | Только KeyGoos.exe |
 
-<sub>Память указана в среднем за 30 секунд работы в трее без переключения столов.</sub>
+<sub>Замеры для версии 1.0.1. В других версиях значения могут отличаться.</sub>
 
 ### Частые вопросы
 
 <details>
-<summary><b>Как найти открытое окно?</b></summary>
+<summary><b>Куда пропал пустой рабочий стол?</b></summary>
 
-Нажми правой кнопкой на значок в трее → **Открытые окна** → выбери стол и нужное окно.
+KeyGoos автоматически закрывает пустые столы после ухода с них. Первый стол сохраняется. Когда стол удаляется, Windows может изменить номера следующих столов.
 
 </details>
 
@@ -53,33 +74,47 @@ KeyGoos — небольшая утилита на **Rust**, созданная 
 
 ## English
 
-KeyGoos is a lightweight utility written in **Rust** to make switching between virtual desktops in **Windows 11** easier.
+**KeyGoos** is a **Rust** utility for switching between virtual desktops on **Windows 11 x64**. Keep your browser on desktop 1, your editor on 2 and chats on 3, then jump straight to any of them without opening Task View.
 
-[Download KeyGoos.exe for Windows 11 x64](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+### Quick start
 
-| Keyboard shortcut | Action |
-| --- | --- |
-| <kbd>Alt</kbd> + <kbd>1–9</kbd> | Switch to a desktop by number |
-| <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Move the active window to the selected desktop and switch to it |
+1. [Download KeyGoos.exe](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe), save it in a permanent folder and run it.
+2. Focus a window and press **Alt + Shift + 2**. KeyGoos creates desktop 2 if needed and takes the window there.
+3. Press **Alt + 1** to return. The window stays on desktop 2.
 
-For example, press **Alt + 2** to switch to desktop 2, or **Alt + Shift + 2** to take the active window with you.
+### Keyboard shortcuts
+
+| Task | Shortcut | Result |
+| :--- | :--- | :--- |
+| **Switch desktops** | <kbd>Alt</kbd> + <kbd>1–9</kbd> | Jump to the selected desktop. Windows stay where they are. |
+| **Take a window along** | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Move the active window and switch to its new desktop. |
+
+### System tray
+
+Right-click the KeyGoos icon near the clock.
+
+| Menu item | Action |
+| :--- | :--- |
+| **Open windows** | Pick a desktop, then a window to focus it. |
+| **Start with Windows** | Check to launch at sign-in. Uncheck to disable startup. |
+| **Exit** | Close KeyGoos and release its shortcuts. |
+| **Uninstall KeyGoos…** | Open the uninstall dialog. |
 
 ### Resource usage
 
-| Resource | KeyGoos 1.0.1 |
-| :--- | ---: |
-| Memory usage while idle | **19.35 MiB** |
-| KeyGoos.exe file size | **299 KiB** |
+| Metric | Value | Measurement |
+| :--- | ---: | :--- |
+| Memory | **19.35 MiB** | Average working set over 30 seconds idle in the tray |
+| File size | **299 KiB** | KeyGoos.exe only |
 
-<sub>Memory usage is the average working set over 30 seconds with KeyGoos idle in the system tray.</sub>
-
+<sub>Measured on version 1.0.1. Other versions may differ.</sub>
 
 ### Frequently asked questions
 
 <details>
-<summary><b>How do I find an open window?</b></summary>
+<summary><b>Why did an empty desktop disappear?</b></summary>
 
-Right-click the tray icon, select **Open windows**, then choose a desktop and a window.
+KeyGoos automatically closes empty desktops after you leave them. It keeps the first desktop. Windows may renumber subsequent desktops after one closes.
 
 </details>
 
