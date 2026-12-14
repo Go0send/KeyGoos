@@ -27,9 +27,12 @@ KeyGoos — небольшая утилита на **Rust**, созданная 
 
 ### Расход ресурсов
 
-**19,35 МиБ ОЗУ** · **0,02 % ЦП** · **299 КиБ на диске**
+| Ресурс | KeyGoos 1.0.1 |
+| :--- | ---: |
+| Оперативная память в трее | **19,35 МиБ** |
+| Размер KeyGoos.exe | **299 КиБ** |
 
-Средние значения для KeyGoos 1.0.1 за 30 секунд в трее без переключения столов. Память измерена по рабочему набору процесса, нагрузка на ЦП — по всем 16 логическим процессорам тестового ПК.
+<sub>Память указана в среднем за 30 секунд работы в трее без переключения столов.</sub>
 
 ## English
 
@@ -46,6 +49,9 @@ For example, press **Alt + 2** to switch to desktop 2, or **Alt + Shift + 2** to
 
 ### Resource usage
 
-**19.35 MiB RAM** · **0.02% CPU** · **299 KiB executable**
+| Resource | KeyGoos 1.0.1 |
+| :--- | ---: |
+| Memory usage while idle | **19.35 MiB** |
+| KeyGoos.exe file size | **299 KiB** |
 
-Memory and CPU usage were averaged over 30 seconds with KeyGoos 1.0.1 idle in the system tray. Memory reflects the process working set. CPU usage is the share of total capacity across 16 logical processors.
+<sub>Memory usage is the average working set over 30 seconds with KeyGoos idle in the system tray.</sub>
