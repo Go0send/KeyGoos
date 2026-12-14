@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./goose.svg" width="920" alt="KeyGoos — виртуальные рабочие столы Windows 11">
+<img src="./desktop-flow.svg" width="960" alt="KeyGoos — виртуальные рабочие столы Windows 11">
 
 **[Русский](#русский)** &nbsp; · &nbsp; **[English](#english)**
 
-[![Релиз](https://img.shields.io/github/v/release/Go0send/KeyGoos?label=релиз&color=ffb397&labelColor=603d34)](https://github.com/Go0send/KeyGoos/releases/latest) [![Скачивания](https://img.shields.io/github/downloads/Go0send/KeyGoos/total?label=скачивания&color=ffb397&labelColor=603d34)](https://github.com/Go0send/KeyGoos/releases) [![Звёзды](https://img.shields.io/github/stars/Go0send/KeyGoos?style=flat&label=звёзды&color=ffb397&labelColor=603d34)](https://github.com/Go0send/KeyGoos/stargazers)
+[![Релиз](https://img.shields.io/github/v/release/Go0send/KeyGoos?label=релиз&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases/latest) [![Скачивания](https://img.shields.io/github/downloads/Go0send/KeyGoos/total?label=скачивания&color=8db6ff&labelColor=233350)](https://github.com/Go0send/KeyGoos/releases) [![Звёзды](https://img.shields.io/github/stars/Go0send/KeyGoos?style=flat&label=звёзды&color=75f1de&labelColor=233350)](https://github.com/Go0send/KeyGoos/stargazers)
 
-[![Скачать KeyGoos.exe для Windows 11 x64](https://img.shields.io/badge/Windows_11_x64-↓_Скачать_.exe-ffb397?style=for-the-badge&labelColor=603d34)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
+[![Скачать KeyGoos.exe для Windows 11 x64](https://img.shields.io/badge/Windows_11_x64-↓_Скачать_.exe-75f1de?style=for-the-badge&labelColor=14213d)](https://github.com/Go0send/KeyGoos/releases/latest/download/KeyGoos.exe)
 
 </div>
 
@@ -14,14 +14,12 @@
 
 KeyGoos — небольшая утилита на **Rust**, созданная с одной целью — упростить переключение между виртуальными рабочими столами **Windows 11**.
 
-![Alt + 1–9 — смена стола, Alt + Shift + 1–9 — перенос окна](./shortcuts.svg)
-
 | Горячие клавиши | Действие |
 | --- | --- |
 | <kbd>Alt</kbd> + <kbd>1–9</kbd> | Перейти на рабочий стол по номеру |
 | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Перенести активное окно и перейти вместе с ним |
 
-### 🟠 Расход ресурсов
+### Расход ресурсов
 
 | Ресурс | KeyGoos 1.0.1 |
 | :--- | ---: |
@@ -66,7 +64,7 @@ KeyGoos is a lightweight utility written in **Rust** to make switching between v
 
 For example, press **Alt + 2** to switch to desktop 2, or **Alt + Shift + 2** to take the active window with you.
 
-### 🟠 Resource usage
+### Resource usage
 
 | Resource | KeyGoos 1.0.1 |
 | :--- | ---: |
