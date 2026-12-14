@@ -25,6 +25,12 @@ KeyGoos — небольшая утилита на **Rust**, созданная 
 
 Например, нажми **Alt + 2**, чтобы перейти на второй стол, или **Alt + Shift + 2**, чтобы взять текущее окно с собой.
 
+### Расход ресурсов
+
+**19,35 МиБ ОЗУ** · **0,02 % ЦП** · **299 КиБ на диске**
+
+Средние значения для KeyGoos 1.0.1 за 30 секунд в трее без переключения столов. Память измерена по рабочему набору процесса, нагрузка на ЦП — по всем 16 логическим процессорам тестового ПК.
+
 ## English
 
 KeyGoos is a lightweight utility written in **Rust** to make switching between virtual desktops in **Windows 11** easier.
@@ -37,3 +43,9 @@ KeyGoos is a lightweight utility written in **Rust** to make switching between v
 | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>1–9</kbd> | Move the active window to the selected desktop and switch to it |
 
 For example, press **Alt + 2** to switch to desktop 2, or **Alt + Shift + 2** to take the active window with you.
+
+### Resource usage
+
+**19.35 MiB RAM** · **0.02% CPU** · **299 KiB executable**
+
+Memory and CPU usage were averaged over 30 seconds with KeyGoos 1.0.1 idle in the system tray. Memory reflects the process working set. CPU usage is the share of total capacity across 16 logical processors.
